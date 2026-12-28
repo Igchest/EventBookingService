@@ -7,6 +7,6 @@ public interface IEventService
     IEnumerable<EventResponse> GetAll();
     EventResponse? GetById(Guid id);
     EventResponse Create(EventRequest request);
-    EventResponse? Update(Guid id, UpdateEventRequest request);
+    EventResponse? Update(Guid id, EventRequest request);
     bool Delete(Guid id);
 }
