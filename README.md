@@ -3,13 +3,13 @@
 REST API для управления мероприятиями (создание, просмотр, обновление и удаление). На текущем этапе данные хранятся в оперативной памяти приложения (in-memory), а архитектура подготовлена к дальнейшему расширению и подключению базы данных в следующих спринтах.
 
 ## Стек и технологии
-* **.NET / C#** (ASP.NET Core Minimal API)
-* ** Валидация через DataAnnotations и IValidatableObject.
-* **Problem Details (RFC 9457 / 7807)** — единый стандартизированный формат ответов об ошибках (`400 Bad Request`, `404 Not Found`)
-* **Swagger / OpenAPI (Swashbuckle)** — интерактивная документация API
+.NET / C#** (ASP.NET Core Minimal API)
+Валидация через DataAnnotations и IValidatableObject.
+Problem Details (RFC 9457 / 7807)** — единый стандартизированный формат ответов об ошибках (`400 Bad Request`, `404 Not Found`)
+Swagger / OpenAPI (Swashbuckle)** — интерактивная документация API
 
 ## Структура проекта
-```text
+
 EventBookingService/
 ├── Models/          # Доменные сущности (Event)
 ├── Dtos/            # Контракты запросов и ответов (CreateEventRequest, UpdateEventRequest, EventResponse)
