@@ -29,7 +29,7 @@ public static class EventEndpoints
         })
         .WithName("GetEventById");
 
-        group.MapPost("/", (CreateEventRequest request, IEventService eventService) =>
+        group.MapPost("/", (EventRequest request, IEventService eventService) =>
         {
             var validationErrors = ValidateRequest(request);
             if (validationErrors is not null)
@@ -45,7 +45,7 @@ public static class EventEndpoints
                 value: createdEvent);
         });
 
-        group.MapPut("/{id:guid}", (Guid id, UpdateEventRequest request, IEventService eventService) =>
+        group.MapPut("/{id:guid}", (Guid id, EventRequest request, IEventService eventService) =>
         {
             var validationErrors = ValidateRequest(request);
             if (validationErrors is not null)

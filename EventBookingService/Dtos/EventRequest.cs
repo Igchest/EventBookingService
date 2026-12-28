@@ -2,7 +2,7 @@
 
 namespace EventBookingService.Dtos;
 
-public class CreateEventRequest : IValidatableObject
+public class EventRequest : IValidatableObject
 {
     [Required(ErrorMessage = "Название обязательно для заполнения.")]
     public string Title { get; set; } = string.Empty;
@@ -19,7 +19,7 @@ public class CreateEventRequest : IValidatableObject
     {
         if (StartAt.HasValue && EndAt.HasValue && EndAt <= StartAt)
         {
-            yield return new ValidationResult("Дата окончания должна быть не раньше даты начала.",
+            yield return new ValidationResult("Дата окончания должна быть позже даты начала.",
                 [nameof(EndAt)]);
         }
     }

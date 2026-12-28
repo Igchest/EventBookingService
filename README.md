@@ -4,7 +4,7 @@ REST API для управления мероприятиями (создани�
 
 ## Стек и технологии
 * **.NET / C#** (ASP.NET Core Minimal API)
-* **FluentValidation** — валидация входящих моделей (проверка обязательных полей и корректности интервала дат `EndAt > StartAt`)
+* ** Валидация через DataAnnotations и IValidatableObject.
 * **Problem Details (RFC 9457 / 7807)** — единый стандартизированный формат ответов об ошибках (`400 Bad Request`, `404 Not Found`)
 * **Swagger / OpenAPI (Swashbuckle)** — интерактивная документация API
 
@@ -28,10 +28,10 @@ EventBookingService/
 Откройте терминал (PowerShell, CMD или Bash) и выполните:
 
 # 1. Клонируйте репозиторий
-git clone <url-вашего-репозитория>
+git clone <url-этого-репозитория>
 
 # 2. Перейдите в папку с проектом (где находится файл .csproj)
-cd EventBookingService
+cd EventBookingService/EventBookingService
 
 # 3. Восстановите NuGet-пакеты и соберите приложение
 dotnet restore
@@ -44,5 +44,4 @@ dotnet dev-certs https --trust
 ### 4. Запуск сервера
 Запустите приложение из папки проекта:
 dotnet run
-}
-```
+

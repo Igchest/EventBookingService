@@ -3,7 +3,7 @@
 public record EventResponse(
     Guid Id,
     string Title,
-    string? DesDescription,
+    string? Description,
     DateTime StartAt,
     DateTime EndAt);
     

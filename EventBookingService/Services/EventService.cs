@@ -8,7 +8,7 @@ public class EventService : IEventService
 {
     private readonly ConcurrentDictionary<Guid, Event> _events = new();
 
-    EventResponse IEventService.Create(CreateEventRequest request)
+    EventResponse IEventService.Create(EventRequest request)
     {
         var newEvent = new Event
         {
@@ -43,7 +43,7 @@ public class EventService : IEventService
             : null;
     }
 
-    EventResponse? IEventService.Update(Guid id, UpdateEventRequest request)
+    EventResponse? IEventService.Update(Guid id, EventRequest request)
     {
         if (!_events.TryGetValue(id, out var existingEvent))
         {
