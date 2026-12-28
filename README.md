@@ -4,7 +4,6 @@ REST API для управления мероприятиями (создани�
 
 ## Стек и технологии
 * **.NET / C#** (ASP.NET Core Minimal API)
-* **FluentValidation** — валидация входящих моделей (проверка обязательных полей и корректности интервала дат `EndAt > StartAt`)
 * **Problem Details (RFC 9457 / 7807)** — единый стандартизированный формат ответов об ошибках (`400 Bad Request`, `404 Not Found`)
 * **Swagger / OpenAPI (Swashbuckle)** — интерактивная документация API
 
